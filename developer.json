@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "developer": {
+    "display_name": "YOUR_DISPLAY_NAME",
+    "role": "Developer of NETA",
+    "bio": "",
+    "avatar_url": "https://raw.githubusercontent.com/nopal0871/neta-public-config/main/media/avatar.webp",
+    "hero_media": {
+      "type": "video",
+      "url": "https://videotourl.com/videos/1796708401258-6ace9205-05b8-44e0-a542-fa266784893a.mp4",
+      "poster_url": "https://raw.githubusercontent.com/nopal0871/neta-public-config/main/media/hero-poster.webp",
+      "muted": true,
+      "loop": true
+    },
+    "social_links": [
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": ""
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "url": ""
+      }
+    ],
+    "support_url": ""
+  }
+}
